@@ -1,6 +1,8 @@
 # BPC Ingredient Import Analytics
 
-An exploratory data analysis (EDA) portfolio project using **synthetic** ingredient-import data for India's beauty and personal-care (BPC) market. It demonstrates data cleaning, exploratory analysis, visualization, and business-oriented interpretation. The records are not actual company data and should not be presented as verified market estimates.
+An exploratory data analysis (EDA) portfolio case study for India's beauty and personal-care (BPC) ingredients market. It demonstrates how I approach business data analysis in my work as a Data Analyst, using a synthetic dataset so I can share the analytical workflow without disclosing confidential company information.
+
+> **Confidentiality note:** The observations and metrics in this repository are synthetic and are not company data, actual business results, or verified market estimates. Ingredient and manufacturer names provide illustrative context only; their inclusion does not imply actual sourcing, customer, or supplier relationships. This is an independent portfolio demonstration and is not an official employer publication.
 
 ## Business question
 
