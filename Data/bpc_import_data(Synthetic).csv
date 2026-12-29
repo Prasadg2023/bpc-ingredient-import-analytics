@@ -1,0 +1,13 @@
+﻿ingredient_id,ingredient_name,function_category,global_manufacturer,origin_country,cif_price_usd_kg,landed_cost_inr_kg,annual_india_demand_kg,margin_potential_pct,target_formulation_type,primary_b2b_buyer_segment,target_customer_hubs_india
+ING-101,Niacinamide (Vitamin B3 99%),Brightening / Barrier Repair,Lonza Group / DSM,Switzerland,18.5,1850.0,65000,0.285,Blemish Serums & Daily Moisturizers,D2C Skincare Brands & CMOs,"Mumbai, Bengaluru, Delhi NCR"
+ING-102,Hyaluronic Acid (Low Molecular Weight),Deep Hydrating Active,Bloomage Biotech,China,140.0,13800.0,12500,0.35,Hydrating Serums & Essence Sheets,Premium D2C Brands,"Mumbai, Gurgaon, Bengaluru"
+ING-103,Centella Asiatica (70% Madecassoside),Skin Soothing & Cica Active,Biospectrum / Gattefossé,South Korea,320.0,31500.0,4200,0.42,Barrier Repair Creams & Acne Gels,D2C Skincare & Dermatological Brands,"Bengaluru, Hyderabad, Mumbai"
+ING-104,Squalane (Olive-Derived 99%),Emollient / Skin Identical,Sophim,France,45.0,4450.0,18000,0.25,Face Oils & Lightweight Lotions,Contract Manufacturers (CMOs),"Baddi (HP), Thane, Ahmedabad"
+ING-105,Alpha Arbutin (Pure Synthetic),Hyperpigmentation Active,DSM-Firmenich,Switzerland,185.0,18200.0,8500,0.38,De-Pigmentation Serums & Spot Treatments,Derma Cosmetics & D2C Brands,"Mumbai, Delhi NCR, Chennai"
+ING-106,Salicylic Acid (30% Encapsulated),Exfoliant & Anti-Acne,BASF SE,Germany,28.0,2750.0,35000,0.29,Acne Cleansers & Exfoliating Toners,Enterprise Pharma & Cosmetics Mfrs,"Baddi, Hyderabad, Ahmedabad"
+ING-107,Ceramide NP / AP / EOP Complex,Lipid Barrier Restoration,Evonik Industries,Germany,650.0,64000.0,1800,0.45,Intense Moisture Creams & Barrier Lotions,Premium Clinical Skincare Brands,"Mumbai, Bengaluru"
+ING-108,Bakuchiol (99% Natural Retinol Alt),Botanical Anti-Aging,Sytheon Ltd,USA,850.0,83500.0,1200,0.48,Clean Beauty Night Oils & Retinol-Alt Serums,Clean & Organic D2C Brands,"Bengaluru, Delhi NCR, Goa"
+ING-109,3-O-Ethyl Ascorbic Acid (Vit C),Stable Vitamin C Active,Cosmo Actives / Corum,Taiwan,95.0,9350.0,22000,0.31,Glow Serums & Vitamin C Day Lotions,Mass-Premium D2C Brands & CMOs,"Mumbai, Thane, Baddi"
+ING-110,Palmitoyl Tripeptide-5 Complex,Collagen Synthesis Peptide,Sederma (Croda International),France,420.0,41200.0,2500,0.41,Firming Eye Creams & Anti-Wrinkle Serums,Enterprise Cosmetic Brands,"Mumbai, Bengaluru, Hyderabad"
+ING-111,Zinc PCA (Pyrrolidone Carboxylic),Sebum Control & Anti-Microbial,Solabia Group,France,52.0,5100.0,14000,0.275,Oily Skin Mattifying Gels & Shampoos,Personal Care & Haircare Mfrs,"Baddi, Kolkata, Chennai"
+ING-112,Polyglutamic Acid (PGA High Pure),Humectant & Moisture Film,Ichimaru Pharcos,Japan,290.0,28500.0,3100,0.395,Plumping Essences & Hydration Primers,Luxury & Prestige D2C Brands,"Mumbai, Gurgaon"
