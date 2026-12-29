@@ -72,8 +72,7 @@ The script validates and combines the input files, prints summary tables, and sa
 ```text
 Data/       Synthetic source CSV files
 eda_analysis.ipynb  Interactive EDA with explanations, tables, and charts
-eda.py      Reproducible command-line cleaning, validation, summaries, and charts
-reports/    Generated figures (created by eda.py)
+reports/    Generated figures (created by eda_analysis.ipynb)
 ```
 
 ## Interpretation and limitations
