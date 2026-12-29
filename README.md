@@ -1,8 +1,8 @@
 # BPC Ingredient Import Analytics
 
-An exploratory data analysis (EDA) portfolio case study for India's beauty and personal-care (BPC) ingredients market. It demonstrates how I approach business data analysis in my work as a Data Analyst, using a synthetic dataset so I can share the analytical workflow without disclosing confidential company information.
+An exploratory data analysis (EDA) portfolio case study for India's beauty and personal-care (BPC) ingredients market. It demonstrates the kind of analysis I do in my Data Analyst role while using synthetic data to protect employer confidentiality.
 
-> **Confidentiality note:** The observations and metrics in this repository are synthetic and are not company data, actual business results, or verified market estimates. Ingredient and manufacturer names provide illustrative context only; their inclusion does not imply actual sourcing, customer, or supplier relationships. This is an independent portfolio demonstration and is not an official employer publication.
+> **Confidentiality note:** The observations and metrics in this repository are synthetic—not employer data, actual company results, or verified market estimates. Ingredient and manufacturer names are illustrative and do not imply real sourcing, customer, or supplier relationships. This is an independent portfolio demonstration, not an official employer publication.
 
 ## Business question
 
@@ -52,20 +52,13 @@ Demand and landed cost have a sample Pearson correlation of about **-0.50**. Thi
 
 ## Run the analysis
 
-### Interactive notebook
-
-Open [eda_analysis.ipynb](eda_analysis.ipynb) in VS Code with the Jupyter extension or in JupyterLab, select a Python kernel, and run all cells from the project root.
-
-### Python script
-
-Use Python 3.10 or later:
+Use Python 3.10 or later and install the requirements:
 
 ```bash
 python -m pip install -r requirements.txt
-python eda.py
 ```
 
-The script validates and combines the input files, prints summary tables, and saves three charts under `reports/figures/`.
+Open [eda_analysis.ipynb](eda_analysis.ipynb) in VS Code with the Jupyter extension, select a Python kernel with the installed requirements, and run all cells from the project root. The notebook recreates the snapshot charts in `reports/figures/`.
 
 ## Repository layout
 
@@ -77,7 +70,7 @@ reports/    Generated figures (created by eda_analysis.ipynb)
 
 ## Interpretation and limitations
 
-- The data is explicitly labeled synthetic and is not evidence of work performed for an employer or of actual market conditions.
+- The workflow is a portfolio demonstration, not a reconstruction of actual employer findings. Dataset values are synthetic and do not represent actual market conditions.
 - This is a small, single-snapshot sample with estimated values; demand, costs, and margins have no documented dates, methodology, or confidence intervals.
 - Ingredient grades, manufacturers, and product identities may not be comparable. Potential duplicate records require manual review before aggregation or procurement decisions.
 - Correlations and rankings are exploratory and should not be used as forecasts or sourcing recommendations without validated data.
